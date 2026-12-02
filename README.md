@@ -2,7 +2,7 @@
 
 ### A budding Java developer
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=quyujun41-eng&label=Profile views&color=0e75b6&style=flat" alt="quyujun41-eng" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=quyujun41-eng&label=Profile+views&color=0e75b6&style=flat" alt="quyujun41-eng" /> </p>
 
 - 🔭 I'm currently working on **后端订单、短链接项目..**
 
